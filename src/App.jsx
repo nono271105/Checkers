@@ -1,4 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import Board from './components/Board'
 import Controls from './components/Controls'
 import { initBoard, getAllValidMoves, applyMove, countPieces, isGameOver } from './game/logic'
@@ -148,6 +149,7 @@ export default function App(){
           </div>
         </div>
       </div>
+      <Analytics />
     </div>
   )
 }
